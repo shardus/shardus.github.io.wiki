@@ -12,7 +12,10 @@ https://etherscan.io/token/00
 
 To add **SHRD** to the **Coinomi Wallet** follow these steps:
 
-Go into the Ethereum page
-Slide left a few times to get the dApps page
-From the top right menu select "Add ERC20 token"
-Fill out the form using the information above
+* Go into the Ethereum page.
+
+* Slide left a few times to get the dApps page.
+
+* From the top right menu select "Add ERC20 token".
+
+* Fill out the form using the information above.
