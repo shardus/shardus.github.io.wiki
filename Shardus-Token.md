@@ -1,5 +1,3 @@
-# Shardus Token (ST)
-
 The Shardus Token (ST) is an incentive utility token. Its primary purpose is to incentivize development of the project. Details about distribution and current circulation are updated monthly and available online. The Liberdus Coin (LC) and payment network represent the first applications of  the Shardus technology.
 
 The Shardus Token was previously called the "Unblocked Ledger Token" with the symbol ULT. It may still be listed on other sites with this name and symbol.
