@@ -1,4 +1,3 @@
-# SHRD Contract
 
 **The SHRD Contract address is**: 00
 
