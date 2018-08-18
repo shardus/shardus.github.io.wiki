@@ -3,19 +3,12 @@
 The first number after the month is how much ST was distributed that month. The second number is the total ST in circulation.
 
 **Actual**
-
-_Q2 2018_
-
-* **Apr**   472,500 472,500
-
-* **May**   646,051 1,118,551
-
-* **Jun**   976,175 2,094,726
-
-_Q3 2018_
-
-* **Jul**   1,089,715 3,184,441
-
+* _Q2 2018_
+  - **Apr**   472,500 472,500
+  - **May**   646,051 1,118,551
+  - **Jun**   976,175 2,094,726
+* _Q3 2018_
+  - **Jul**   1,089,715 3,184,441
 
 **Estimated**
 
