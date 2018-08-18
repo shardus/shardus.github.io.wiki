@@ -1,13 +1,8 @@
-
-**The SHRD Contract address is**: 00
-
-**Name**: Shardus Token
-
-**Symbol**: SHRD
-
-**Decimals**: 18
-
-https://etherscan.io/token/00
+* **The ST Contract address is**: 00
+* **Name**: Shardus Token
+* **Symbol**: SHRD
+* **Decimals**: 18
+* https://etherscan.io/token/00
 
 To add **SHRD** to the **Coinomi Wallet** follow these steps:
 
