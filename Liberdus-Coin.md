@@ -13,4 +13,4 @@ The Liberdus payment network is the first applications of Shardus technology. Th
 * The total supply of LC is not fixed and can gradually fluctuate based on what the community chooses for the miner rewards and transaction fees. The LC supply will initially be close to the ST supply when the Liberdus network is launched.
 * Other projects which fork the Liberdus software will need to give at least 1% of the new project coin to LC holders in addition to meeting the licensing requirements for Shardus. Doing so will also help the new project gain an immediate community of users.
 
-See [Shardus Token](../Shardus-Token).
+See [Shardus Token](Shardus-Token).
