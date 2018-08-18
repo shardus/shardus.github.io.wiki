@@ -1,6 +1,7 @@
+Due to a name change the contract will be moving soon.
 * **The ST Contract address is**: 00
 * **Name**: Shardus Token
-* **Symbol**: SHRD
+* **Symbol**: ST
 * **Decimals**: 18
 * https://etherscan.io/token/00
 
