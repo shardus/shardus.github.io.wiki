@@ -16,4 +16,4 @@ The Shardus Token was previously called the "Unblocked Ledger Token" with the sy
 * Commercial projects which want to use the Shardus software can obtain a license token by burning a percentage of ST through the ST smart contract. The percentage will be determined when the Shardus software is released and may subsequently be adjusted based on market conditions.
 * After 10 years (from the excess burn event), the Shardus software will be licensed under a Creative Commons BY license. The ST in circulation will be converted to LC at a 1 LC per 10 ST ratio and the ST smart contract will be frozen.
 
-See [Liberdus Coin](Liberdus-Coin)
+See [Liberdus Coin](Liberdus-Coin).
