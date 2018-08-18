@@ -1,6 +1,6 @@
-**How to Trade SHRD**
+Please note that the Shardus project will never sell any tokens. However, due to the nature of token economies, token holders will be able to trade on decentralized marketplaces. The following are steps for how to trade the token. 
 
-Please note Shardus will never sell SHRD as it is an incentive utility token. However, due to the nature of token economies, SHRD may be available for trade on decentralized marketplaces. The following is an explanation of how one might trade in the token. 
+Note that the token is currently call "Unblocked Ledger Token" and has the symbol ULT. In the future other sites will update to the name "Shardus Token" and the symbol ST.
 
 **1. Install the MetaMask wallet.**
 * Visit the MetaMask.io website.
@@ -15,9 +15,9 @@ Please note Shardus will never sell SHRD as it is an incentive utility token. Ho
 * From the drop down menu, select "Show QR Code" and scan the code with your mobile wallet.
 * Or copy the address to the clipboard. Paste the address in the "Send to" field of the exchange or wallet.
 
-**4. Convert ETH to SHRD.**
+**4. Convert ETH to ULT.**
 * Visit the bancor.network website.
-* Set "Receive" to SHRD or whatever you want to buy.
+* Set "Receive" to ULT or whatever you want to buy.
 * Set "Pay with" to ETH, DAI or whatever you want to sell.
 * Set either the amount you want to send or the amount you want to receive.
 * Click the "Convert" button, verify the amounts and accept the conversion.
