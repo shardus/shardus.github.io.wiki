@@ -1,8 +1,6 @@
-# Advanced FAQ
+**What is Shardus?**
 
-**What is the purpose of Shardus?**
-
-Shardus aims to build and showcase a linearly scalable, self-governing, truly decentralized payment network. The software built to showcase this payment network provides a platform that can be reused to build other networks for enterprise or public use.
+Shardus is a project building the base software for a linearly scalable, truly decentralized, sharded ledger. This software can be used as a starting point for other public or private decentralized applications by adding a custom transaction layer. Decentralized application which are built using Shardus will be able to scale to accommodate more throughput as demand grows, by adding more nodes to the network. The first application to use Shardus is the Liberdus payment network and coin.
 
 **Does this project have a token?**
 
