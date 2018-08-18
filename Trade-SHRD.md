@@ -3,12 +3,12 @@ Please note that the Shardus project will never sell any tokens. However, due to
 Note that the token is currently call "Unblocked Ledger Token" and has the symbol ULT. In the future other sites will update to the name "Shardus Token" and the symbol ST.
 
 1. **Install the MetaMask wallet.**
-* Visit the MetaMask.io website.
-* Click the appropriate link to install the wallet based on what browser you are using.
-* Accept the terms and warnings.
-* Be sure to save you pass phrase in a safe place.
-* Select a password. Even if you forget this password, you can recover using the pass phras1. e.
-* Watch this video for a detailed tutorial.
+  * Visit the MetaMask.io website.
+  * Click the appropriate link to install the wallet based on what browser you are using.
+  * Accept the terms and warnings.
+  * Be sure to save you pass phrase in a safe place.
+  * Select a password. Even if you forget this password, you can recover using the pass phras1. e.
+  * Watch this video for a detailed tutorial.
 
 1. **Add Ethereum (ETH) to your MetaMask wallet.** 
 * Even if you are going to buy with another token, you still need a little ETH in the MetaMask wallet to cover the network fees (about $5 USD worth of ETH should be sufficient to cover the fees).
