@@ -1,7 +1,7 @@
 **Distribution Model**
 * [[Shardus Token]]
 * [[Liberdus Coin]]
-* [[SHRD to LBRD]]
+* [[Token to Coin]]
 * [[Reimbursements]]
 * [[Advanced FAQ]]
 
