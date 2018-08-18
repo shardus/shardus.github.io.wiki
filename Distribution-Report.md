@@ -1,8 +1,6 @@
-# Distribution Report
+**Monthly Report for Shardus Token (ST) distribution.**
 
-**Monthly Report for SHRD token distribution.**
-
-The first number after the month is how much SHRD was distributed that month. The second number is the total SHRD in circulation.
+The first number after the month is how much ST was distributed that month. The second number is the total ST in circulation.
 
 **Actual**
 
