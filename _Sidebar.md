@@ -8,6 +8,6 @@
 ---
 
 **Circulating Supply**
-* [[SHRD Contract]]
+* [[Contract]]
 * [[Distribution Report]]
 * [[Trade SHRD]]
