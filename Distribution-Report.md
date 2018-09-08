@@ -9,6 +9,7 @@ The first number after the month is how much ST was distributed that month. The 
   - **Jun**   976,175 2,094,726
 * _Q3 2018_
   - **Jul**   1,089,715 3,184,441
+  - **Aug**   1,154,710 4,339,151
 
 **Estimated**
 * _Q2 2018_
