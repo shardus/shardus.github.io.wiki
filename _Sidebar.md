@@ -10,4 +10,5 @@
 **Circulating Supply**
 * [[Contract]]
 * [[Distribution Report]]
+* [[Validate Supply]]
 * [[Trade]]
