@@ -1,5 +1,5 @@
-Due to a name change the contract will be moving soon.
-* **The ST Contract address is**: 00
+Due to a name change of the project from "Unblock Ledger" to "Shardus" the contract will be moving soon.
+* **The ST Contract address is**: To Be Determined
 * **Name**: Shardus Token
 * **Symbol**: ST
 * **Decimals**: 18
