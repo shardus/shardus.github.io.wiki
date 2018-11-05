@@ -1,5 +1,7 @@
 **Monthly Report for Shardus Token (ST) distribution.**
 
+How to [Validate Supply](Validate-Supply) in this report against the Ethereum contract.
+
 **Quarter/Year**|**Month**|**Monthly Distribution<br>Estimated**|**Total Supply<br>Estimated**|**Monthly Distribution<br>Actual**|**Total Supply<br>Actual**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:
 **Q2 2018**|Apr|500,000|500,000|472,500|472,500
