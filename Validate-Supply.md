@@ -1,4 +1,4 @@
-To validate the "Total Supply Actual" given in the [Distribution Report](Distribution-Report) against the Ethereum contract do the following.
+To validate the "Total Supply Actual" given in the [Distribution Report](Distribution-Report) against the [Ethereum contract](Contract) do the following.
 
 * Use the etherscan.io website which lets you explore the Ethereum network transactions and view token transfers.
 * Enter "Unblocked Ledger" in the search box and go to the contract page.
