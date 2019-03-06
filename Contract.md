@@ -1,4 +1,4 @@
-Due to a name change of the project from "Unblock Ledger" to "Shardus" the symbol is ULT.
+Since the Shardus project was initially called the Unblocked Ledger project the symbol for the token is still ULT.
 
 * **The ULT Contract address is**: 0x09617f6fd6cf8a71278ec86e23bbab29c04353a7
 * **Name**: Unblocked Ledger Token
