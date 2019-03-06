@@ -8,7 +8,7 @@ The first application built using the Shardus software will be the Liberdus paym
 
 **Is there a token for this project?**
 
-Yes, there is a token on the Ethereum network called Unblocked Ledger Token (ULT). In the near future this token will be renamed to Shardus Token (ST). The token is given in exchange for code development and bounty completion. The token is given at a rate of $0.10 per token. The token is not sold in a presale or an ICO.
+Yes, there is a token on the Ethereum network called Unblocked Ledger Token (ULT). The token is given in exchange for code development and bounty completion. The token is given at a rate of $0.10 per token. The token is not sold in a presale or an ICO.
 
 **How can I obtain tokens?**
 
