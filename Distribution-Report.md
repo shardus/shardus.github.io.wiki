@@ -1,4 +1,4 @@
-**Monthly Report for Shardus Token (ST) distribution.**
+**Monthly Report for Shardus Token (ULT) distribution.**
 
 How to [Validate Supply](Validate-Supply) in this report against the Ethereum contract.
 
@@ -29,4 +29,4 @@ How to [Validate Supply](Validate-Supply) in this report against the Ethereum co
 | |Feb|12,000,000<br>(10M airdrop)|53,000,000| | 
 | |Mar|8,000,000<br>(6M reimbursement)|61,000,000| | 
 
-ST distribution stops; future development supported by the Liberdus maintenance fund.
+ULT distribution stops; future development supported by the Liberdus maintenance fund.
