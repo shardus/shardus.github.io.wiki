@@ -1,13 +1,11 @@
 Please note that the Shardus project will never sell any tokens. However, due to the nature of token economies, token holders will be able to trade on decentralized marketplaces. The following are steps for how to trade the token. 
 
-Note that the token is currently call "Unblocked Ledger Token" and has the symbol ULT. In the future other sites will update to the name "Shardus Token" and the symbol ST.
-
 **1. Install the MetaMask wallet.**
   * Visit the MetaMask.io website.
   * Click the appropriate link to install the wallet based on what browser you are using.
   * Accept the terms and warnings.
   * Be sure to save you pass phrase in a safe place.
-  * Select a password. Even if you forget this password, you can recover using the pass phras1. e.
+  * Select a password. Even if you forget this password, you can recover using the pass phrase.
   * Watch this video for a detailed tutorial.
 
 **2. Add Ethereum (ETH) to your MetaMask wallet.** 
@@ -16,10 +14,10 @@ Note that the token is currently call "Unblocked Ledger Token" and has the symbo
   * Or copy the address to the clipboard. Paste the address in the "Send to" field of the exchange or wallet.
 
 **3. Convert ETH to ULT.**
-  * Visit the bancor.network website.
-  * Set "Receive" to ULT or whatever you want to buy.
+  * Visit the Shardus.com website.
+  * Scroll down to the TOKEN section and click the "Buy" button.
   * Set "Pay with" to ETH, DAI or whatever you want to sell.
   * Set either the amount you want to send or the amount you want to receive.
-  * Click the "Convert" button, verify the amounts and accept the conversion.
+  * Click the "Buy" button, verify the amounts and accept the conversion.
   * Click the MetaMask wallet icon (in the top right area of the browser window).
   * Click the "Submit" button in MetaMask.
