@@ -25,11 +25,11 @@ How to [Validate Supply](Validate-Supply) in this report against the Ethereum co
 **Q4 2019**|Oct|2,000,000|35,000,000| 669,280 | 14,934,409
 | |Nov|2,000,000|37,000,000| | 
 | |Dec|2,000,000|39,000,000| | 
-**Q1 2020**|Oct|2,000,000|41,000,000| | 
-| |Nov|2,000,000|43,000,000| | 
-| |Dec|2,000,000|45,000,000| | 
-**Q2 2020**|Jan|2,000,000|47,000,000| | 
-| |Feb|12,000,000<br>(10M airdrop)|59,000,000| | 
-| |Mar|8,000,000<br>(6M reimbursement)|67,000,000| | 
+**Q1 2020**|Jan|2,000,000|41,000,000| | 
+| |Feb|2,000,000|43,000,000| | 
+| |Mar|2,000,000|45,000,000| | 
+**Q2 2020**|Apr|2,000,000|47,000,000| | 
+| |May|12,000,000<br>(10M airdrop)|59,000,000| | 
+| |Jun|8,000,000<br>(6M reimbursement)|67,000,000| | 
 
 ULT distribution stops; future development supported by the Liberdus maintenance fund.
