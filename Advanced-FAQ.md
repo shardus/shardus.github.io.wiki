@@ -22,10 +22,6 @@ Once the project is completed, the source code will be made available under a Cr
 
 Public, non-commercial projects built using Shardus are asked to contribute at least 1% of the initial coins or tokens to the Shardus Token holders. This also helps the public project gain an initial community of users. For enterprise or commercial use, a license is obtained by submitting Shardus Tokens to the smart contract to obtain a license token. The submitted Shardus Tokens are burned to benefit all Shardus Token holders.
 
-**Is this project similar to EOS?**
-
-In some ways it is similar to EOS since we are both building platform software and are distributing a token that can later be transferred to the network developed by the project. However, our network is technically very different in many ways. One key difference is our goal of maximum decentralization with many nodes able to join the network and low resource requirements for the nodes.
-
 **Why is there no ICO?**
 
 Instead of selling our tokens for other tokens (like Bitcoin or Ethereum) and using that to pay the developers, we are directly giving our tokens as gratuity to developers for helping to create the Shardus software. We are also giving our tokens for completing bounties or providing other services to the project. The tokens will gain value based on the efforts of those who contributed to the project and the contributors will be the first to realize the gains of their efforts. This better aligns the incentives to ensure the project being successfully completed.
@@ -51,5 +47,5 @@ Grouping transactions into blocks has many inherent disadvantages. Processing ea
 
 **Where can I get answers to more questions?**
 
-You can email info@ulcproject.com or ask on our Reddit group.
+You can email info@shardus.com or ask on our Reddit group.
 
