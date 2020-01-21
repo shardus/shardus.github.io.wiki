@@ -7,11 +7,10 @@ The Shardus Token (ULT) is an utility token. Its primary purpose is to incentivi
 * The early contributors to the project are reimbursed with ULT for past efforts and expenses incurred due to the project. The total amount to be reimbursed is announced at the start of the project. The reimbursement is done with a limit of 2% per month. After the project is completed any amount remaining is reimbursed at once.
 * A maximum of 10,000,000 ULT will be given freely as part of airdrops to members of cryptocurrency communities.
 * A monthly report is published on the website of how many ULT were distributed that month. These numbers can also be verified by examining the ULT smart contract.
-* Once the Liberdus network is developed and deployed, the excess ULT tokens in the ERC-20 contract not already distributed are burned. The maintenance fund from Liberdus will be used to provide future support for Liberdus and Shardus software.
-* The holders of ULT tokens will be able to obtain LC on the Liberdus network after it is deployed at a 1:1 ratio. The ULT are not lost when LC is obtained.
+* Once the Liberdus network is developed and deployed, the Shardus association will be dissolved and more Shardus token will not be created. The Liberdus decentralized network will allow the community to take over the Shardus and Liberdus software.
+* Once the Liberdus network is deployed, members of the Shardus community will be able to immediately participate on the Liberdus network.
 * The Shardus software will be released under a Creative Commons BY-NC-SA license.
-* Non-commercial projects which use the Shardus software will be asked to distribute at least 1% of the tokens or coins of the project to ULT holders. Doing so will help the new project gain an immediate community of users.
-* Commercial projects which want to use the Shardus software can obtain a license token by burning a percentage of ULT through the ULT smart contract. The percentage will be determined when the Shardus software is released and may subsequently be adjusted based on market conditions.
-* After 10 years (from the excess burn event), the Shardus software will be licensed under a Creative Commons BY license. The ULT in circulation will be converted to LC at a 1 LC per 10 ULT ratio and the ULT smart contract will be frozen.
+*  Once the Shardus association is dissolved, the Shardus software will be open source and available to use under a Creative Commons license. Projects that use the Shardus software can obtain a license either by purchasing a license through the ULT smart contract or giving ULT holders an incentive to use the decentralized network created by the project. The licensing is based on the honor system and there is no guarantee that a project will obtain a license for the Shardus software.
+* After 50 years (from the release of the Shardus software), the Shardus software will be licensed under a Creative Commons BY license. The ULT in circulation will be converted to LC at a rate determined by the Liberdus community and the ULT smart contract will be frozen.
 
 See [Liberdus Coin](Liberdus-Coin).
