@@ -16,7 +16,7 @@ There are several ways. If you are a developer you should fill out the Join form
 
 **Is the Shardus Project open source?**
 
-Once the project is completed, the source code will be made available under a [Creative Commons BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/) license with a restriction on commercial use. After 10 years, it will be available under a Creative Commons BY license with no restrictions. Anyone interested in reviewing the code during development, may do so with a NDA which expires after the code is released.
+Once the project is completed, the source code will be made available under a [Creative Commons BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/) license with a restriction on commercial use. After 10 years, it will be available under a [Creative Commons BY](https://creativecommons.org/licenses/by/4.0/) license with no restrictions. Anyone interested in reviewing the code during development, may do so with a NDA which expires after the code is released.
 
 **Is there a license for using the Shardus software?**
 
