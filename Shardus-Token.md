@@ -9,7 +9,7 @@ The Shardus Token (ULT) is an utility token. Its primary purpose is to incentivi
 * A maximum of 10,000,000 ULT will be given freely as part of airdrops to members of cryptocurrency communities.
 * A monthly report is published on the website of how many ULT were distributed that month. These numbers can also be verified by examining the ULT smart contract.
 * Once the Liberdus network is developed and deployed, the Shardus association will be dissolved and more ULT token will not be distributed. Any undistributed ULT remaining will be burned. 
-* Once the Liberdus network is deployed, ULT token holders will be able to claim Liberdus coins on the Liberdus network.
+* Once the Liberdus network is deployed, ULT token holders will be able to claim Liberdus coins on the Liberdus network while continuing to keep the ULT tokens. See [Token to Coin](Token-to-Coin).
 * The Liberdus decentralized network will use a DAO to allow the community to take over the Shardus and Liberdus software development and maintenance.
 * The Shardus software will be released under a Creative Commons BY-NC-SA license.
 * Enterprises that use the Shardus software in a private network can obtain a license by exchanging ULT for a license token through the ULT smart contract. The contract burns the submitted ULT and decreases the supply.
