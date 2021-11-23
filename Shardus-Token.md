@@ -12,9 +12,8 @@ The Shardus Token (ULT) is an utility token. Its primary purpose is to incentivi
 * Once the Liberdus network is deployed, ULT token holders will be able to claim Liberdus coins on the Liberdus network.
 * The Liberdus decentralized network will use a DAO to allow the community to take over the Shardus and Liberdus software development and maintenance.
 * The Shardus software will be released under a Creative Commons BY-NC-SA license.
-* Enterprises that use the Shardus software in a private network can obtain a license by exchanging ULT for a license token through the ULT smart contract. 
+* Enterprises that use the Shardus software in a private network can obtain a license by exchanging ULT for a license token through the ULT smart contract. The contract burns the submitted ULT and decreases the supply.
 * Projects that use the Shardus software and deploy a public network can meet the license requirement by allowing ULT holders to claim coins on the projects network. This incentives ULT holders to use the new network and helps the project grow it's community.
 * The licensing is based on the honor system and there is no guarantee that an enterprise or project will obtain a license for the Shardus software. Projects and enterprises that obtain a license will be recognized on the Shardus website.
-* After 20 years (from the release of the Shardus software), the Shardus software will be licensed under a Creative Commons BY license. The ULT in circulation will be converted to Liberdus coin at a rate determined by the Liberdus community.
 
 See [Liberdus Coin](Liberdus-Coin).
