@@ -4,5 +4,6 @@ The Liberdus payment network will be one of the first applications built using t
 * Once the Liberdus software is released, the Liberdus peer-to-peer network is created by people around the world running the Liberdus software.
 * The holders of ULT tokens will be able to claim an equivalent amount of LC once the Liberdus network is launched.
 * The Liberdus network will support the features of a DAO so that continued development and maintenance of the Shardus and Liberdus code can be supported by issuing LC.
+* More information will be available on the [Liberdus website](https://liberdus.com/).
 
 See [Shardus Token](Shardus-Token).
