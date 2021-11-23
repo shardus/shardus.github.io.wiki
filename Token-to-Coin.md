@@ -4,4 +4,4 @@ There will be an events when Shardus Token (ULT) holders can obtain Liberdus Coi
 * The Liberdus network will support a ULT database transaction. This will be a special broadcast transaction signed by the developers. The transaction contains the link to the snapshot database and the hash of the database. All nodes will download this database and add it to the network state. Accounts will be created in the Liberdus address space for the hash of each address in the database. The account will hold a balance field indicating the amount of ULT specified in the database.
 * The Liberdus network will support a claim transaction which can be used to prove ownership of ULT and LC address to claim LC based on the ULT address. The amount of LC given is based on the balance in the hash of the ULT address.
 * The Liberdus web and mobile client will allow users to create and submit a claim transaction to the Liberdus network.
-* When the ULT has been claimed the account at the hash of the ULT address will be deleted.
+* When the ULT has been claimed the account at the hash of the ULT address will be updated with a claimed timestamp field so that it cannot be claimed again.
