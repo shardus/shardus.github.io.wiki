@@ -1,3 +1,3 @@
-A total of 6,000,000 Shardus Tokens (ULT) will be distributed to 6 early contributors as reimbursement for sweat equity and other expenses related to the project over several years prior to the token launch and for ideas contributed to the project without further Intellectual Property rights claim.
+A total of 6,000,000 Shardus Tokens (ULT) have been distributed to 6 early contributors as reimbursement for early contributions to the project over several years prior to the ULT token being available. The contributions include code development, operating expenses and ideas contributed to the project without further Intellectual Property rights claim.
 
-The tokens will be reimbursed at a rate of 2% per month. Upon final release of the Shardus software and prior to the Liberdus Coin (LC) distribution event, any remaining amount that was not already reimbursed will immediately be distributed.
+The tokens were reimbursed at a rate of 2% per month. The reimbursement is completed.
