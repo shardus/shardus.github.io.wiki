@@ -1,4 +1,4 @@
-Please note that the Shardus project will never sell any tokens. However, due to the nature of token economies, token holders will be able to trade on decentralized marketplaces. The following are steps for how to trade the token. 
+Please note that the Shardus project will never buy or sell any tokens. Individual token holders such as those who have earned the token will be able to trade the token on decentralized exchanges. The following are steps for how to trade the token. 
 
 **1. Install the MetaMask wallet.**
   * Visit the MetaMask.io website.
