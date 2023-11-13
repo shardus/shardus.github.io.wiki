@@ -18,7 +18,7 @@ Polygon
 
 
 To add the token to the MetaMask wallet do the following
-* Got to the token page on CoinGecko https://www.coingecko.com/en/coins/shardus
+* Got to the Shardus token page on CoinGecko https://www.coingecko.com/en/coins/shardus
 * Near the top right, find the Info/Contracts section
 * Click on the MetaMark logo; be sure that MetaMask is open in the same browser.
 
