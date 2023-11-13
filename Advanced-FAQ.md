@@ -1,34 +1,34 @@
 **What is Shardus?**
 
-Shardus is a project building the base software for a linearly scalable, truly decentralized, sharded ledger. This software can be used as a starting point for other public or private decentralized applications by adding a custom transaction layer. Decentralized application which are built using Shardus will be able to scale to accommodate more throughput as demand grows, by adding more nodes to the network. The first application to use Shardus is the Liberdus payment network and coin.
+Shardus is a project building the base software for a linearly scalable, truly decentralized, sharded ledger. This software can be used as a starting point for other public or private decentralized applications by adding a custom application layer. Decentralized application which are built using Shardus will be able to scale to accommodate more throughput as demand grows, by adding more nodes to the network. The first application to use Shardus is the Shardeum smart contract platform.
 
-**What is Liberdus?**
+**What is Shardeum?**
 
-The first application built using the Shardus software will be the Liberdus payment network and coin. Liberdus will have very fast transaction times, very low transaction fees, and sustainable rewards for validators. Liberdus holders can participate in the future direction of the network by voting on economic parameters like transaction fees, validator rewards and maintenance fund.
+The first application built using the Shardus software will be the Shardeum network. Shardeum is an EVM based, Ethereum compatible smart contract platform. Shardeum will have very fast transaction times, very low transaction fees, and sustainable rewards for validators. Shardeum holders can participate in the future direction of the network by voting on economic parameters like transaction fees, validator rewards and maintenance fund.
 
-**Is there a token for this project?**
+**Is there a token for the Shardus project?**
 
-Yes, there is a token on the Ethereum network called Unblocked Ledger Token (ULT). The token is given in exchange for code development and bounty completion. The token is given at a rate of $0.10 per token. The token is not sold in a presale or an ICO.
+Yes, there is a token on the Ethereum network originally called Unblocked Ledger Token (ULT) and now re-branded to Shardus. The token is given in exchange for code development and other direct contributions. The token is not sold in a presale or an ICO.
 
 **How can I obtain tokens?**
 
-There are several ways. If you are a developer you should fill out the Join form and apply to join the development team to earn tokens that way. We also post bounties from time to time and you can earn tokens by completing them. You can also buy or sell the tokens from the Bancor.network decentralized converter.
+There are several ways. If you are a developer you should fill out the Join form and apply to join the development team to earn tokens that way. You can also buy or sell the tokens from a DEX; see the trading page.
 
 **Is the Shardus Project open source?**
 
-Once the project is completed, the source code will be made available under a [Creative Commons BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/) license with a restriction on commercial use. After 20 years, it will be available under a [Creative Commons BY](https://creativecommons.org/licenses/by/4.0/) license with no restrictions. Anyone interested in reviewing the code during development, may do so with a NDA which expires once the code is released.
+Yes, the software will be open source. However, during initial development the software will be in a private repo and developed by a core team. Once the project is completed, the source code will be made available under a [Creative Commons BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/) license with a license required for commercial use. For non-commercial use, it will be available under a [Creative Commons BY](https://creativecommons.org/licenses/by/4.0/) license. Anyone interested in reviewing the code during development, may do so with a NDA which expires once the code is released.
 
 **Is there a license for using the Shardus software?**
 
-Public, non-commercial projects built using Shardus are asked to contribute at least 1% of the initial coins or tokens to the Shardus Token holders. This also helps the public project gain an initial community of users. For enterprise or commercial use, a license is obtained by submitting Shardus Tokens to the smart contract to obtain a license token. The submitted Shardus Tokens are burned to benefit all Shardus Token holders.
+Public networks built using Shardus are asked to contribute at least 1% of the max network supply to the Shardus Token holders. This also helps the public project gain an initial community of users. For enterprise or private networks, a license is obtained by submitting Shardus Tokens to the smart contract to obtain a license token. The submitted Shardus Tokens are burned to benefit all Shardus Token holders.
 
 **Why is there no ICO?**
 
-Instead of selling our tokens for other tokens (like Bitcoin or Ethereum) and using that to pay the developers, we are directly giving our tokens as gratuity to developers for helping to create the Shardus software. We are also giving our tokens for completing bounties or providing other services to the project. The tokens will gain value based on the efforts of those who contributed to the project and the contributors will be the first to realize the gains of their efforts. This better aligns the incentives to ensure the project being successfully completed.
+Instead of selling our tokens for other tokens (like Bitcoin or Ethereum) and using that to pay the developers, we are directly giving our tokens as gratuity to developers for helping to create the Shardus software. We are also giving our tokens for completing bounties or providing other services to the project. This better aligns the incentives to ensure the project being successfully completed.
 
 **What is Proof-of-Quorum?**
 
-Proof-of-Quorum is a type of consensus algorithm which provides a provable receipt for every accepted transaction. It is more energy efficient than POW and does not require staking coins like POS.
+Proof-of-Quorum is a type of consensus algorithm which provides a provable receipt for every accepted transaction. It is more energy efficient than POW.
 
 **What is sharding?**
 
@@ -47,5 +47,5 @@ Grouping transactions into blocks has many inherent disadvantages. Processing ea
 
 **Where can I get answers to more questions?**
 
-You can email info@shardus.com or ask on our Reddit group.
+You can email info@shardus.com or ask on our Discord server.
 
