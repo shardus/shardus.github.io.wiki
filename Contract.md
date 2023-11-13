@@ -1,18 +1,21 @@
 Since the Shardus project was initially called the Unblocked Ledger project the symbol for the token is still ULT.
 
-* Main contract is on Ethereum network:
+Ethereum
+* Main contract is on Ethereum network
 * **Contract address**: 0x09617f6fd6cf8a71278ec86e23bbab29c04353a7
 * **Name**: Unblocked Ledger Token
 * **Symbol**: ULT
 * **Decimals**: 18
 * https://etherscan.io/token/0x09617f6fd6cf8a71278ec86e23bbab29c04353a7
 
-* Bridged contract is on Polygon network:
+Polygon
+* Bridged contract is on Polygon network
 * **Contract address**: 0xf0059cc2b3e980065a906940fbce5f9db7ae40a7
 * **Name**: Shardus
 * **Symbol**: ULT
 * **Decimals**: 18
 * https://polygonscan.com/address/0xf0059cc2b3e980065a906940fbce5f9db7ae40a7
+
 
 To add the token to the **Coinomi Wallet** follow these steps:
 * Go into the Ethereum page.
