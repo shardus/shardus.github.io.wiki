@@ -6,7 +6,7 @@ Please note that the Shardus project will never buy or sell any tokens. Individu
   * Accept the terms and warnings.
   * Be sure to save you pass phrase in a safe place.
   * Select a password. Even if you forget this password, you can recover using the pass phrase.
-  * Watch this video for a detailed tutorial.
+  * Watch this video for a detailed tutorial. https://youtu.be/unYvFiB2WRI
 
 **2. Add Ethereum (ETH) to your MetaMask wallet.** 
   * Even if you are going to buy with another token, you still need a little ETH in the MetaMask wallet to cover the network fees (about $5 USD worth of ETH should be sufficient to cover the fees).
