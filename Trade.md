@@ -13,11 +13,5 @@ Please note that the Shardus project will never buy or sell any tokens. Individu
   * From the drop down menu, select "Show QR Code" and scan the code with your mobile wallet.
   * Or copy the address to the clipboard. Paste the address in the "Send to" field of the exchange or wallet.
 
-**3. Convert ETH to ULT.**
-  * Visit the Shardus.com website.
-  * Scroll down to the TOKEN section and click the "Buy" button.
-  * Set "Pay with" to ETH, DAI or whatever you want to sell.
-  * Set either the amount you want to send or the amount you want to receive.
-  * Click the "Buy" button, verify the amounts and accept the conversion.
-  * Click the MetaMask wallet icon (in the top right area of the browser window).
-  * Click the "Submit" button in MetaMask.
+**3. Convert USDC to ULT.**
+  * Use this link to convert https://app.dodoex.io/?from=USDC&network=polygon&to=ULT
