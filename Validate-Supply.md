@@ -1,4 +1,4 @@
-To validate the "Total Supply Actual" given in the [Distribution Report](Distribution-Report) against the [Ethereum contract](Contract) do the following.
+To validate the "Total Supply" given in the [Distribution Report](Distribution-Report) against the [Ethereum contract](Contract) do the following.
 
 * Go to https://etherscan.io/tokenholdings?a=0x19caf17b4ea9f8dd9b5e8f17ab0c3c10f132691d and record the ULT balance.
 * Go to https://polygonscan.com/tokenholdings?a=0x19caf17b4ea9f8dd9b5e8f17ab0c3c10f132691d and record the ULT balance.
