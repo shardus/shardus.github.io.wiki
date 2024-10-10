@@ -3,7 +3,7 @@
 How to [Validate Supply](Validate-Supply) in this report against the Ethereum contract.
 
 **Quarter/Year**|**Month**|**Monthly Distribution**|**Total Supply**
-:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
+:-----:|:-----:|:-----:|:-----:
 **Q2 2018**|Apr|472,500|472,500
 | |May|646,051|1,118,551
 | |Jun|976,175|2,094,726
