@@ -74,9 +74,20 @@ How to [Validate Supply](Validate-Supply) in this report against the Ethereum co
 | |Aug| 887,350 | 49,823,623
 | |Sep| 934,090 | 50,757,713
 | |Sep| -1,000,000 | 49,757,713
-**Q4 2023**|Oct| 1,188,090 | 50,945,803
-| |Oct| -423,964 adj| 50,521,839
-| |Nov| | 
-| |Dec| | 
+**Q4 2023**|Oct| 1,179,760 | 50,937,473
+| |Nov| 912,440 | 
+| |Dec| 854,250 | 
+**Q1 2024**|Jan|  |  
+| |Feb|  | 
+| |Mar|  | 
+**Q2 2024**|Apr|  |  
+| |May|  | 
+| |Jun|  | 
+**Q3 2024**|Jul|  |  
+| |Aug|  | 
+| |Sep|  | 
+**Q4 2024**|Oct|  |  
+| |Nov|  | 
+| |Dec|  | 
 
 ULT distribution stops; future development supported by the Shardeum ecosystem fund.
