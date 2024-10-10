@@ -17,13 +17,13 @@ Polygon
 * https://polygonscan.com/address/0xf0059cc2b3e980065a906940fbce5f9db7ae40a7
 
 
-To add the token to the MetaMask wallet do the following
+To add the Shardus token to your MetaMask wallet do the following
 * Got to the Shardus token page on CoinGecko https://www.coingecko.com/en/coins/shardus
 * Near the top right, find the Info/Contracts section
 * Click on the MetaMark logo; be sure that MetaMask is open in the same browser.
 
 
-To add the token to the **Coinomi Wallet** follow these steps:
+To add the Shardus token to your **Coinomi Wallet** follow these steps:
 * Go into the Ethereum page.
 * Slide left a few times to get the dApps page.
 * From the top right menu select "Add ERC20 token".
