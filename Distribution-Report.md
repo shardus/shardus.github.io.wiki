@@ -90,4 +90,4 @@ How to [Validate Supply](Validate-Supply) in this report against the Ethereum co
 | |Nov|  | 
 | |Dec|  | 
 
-ULT distribution stops; future development supported by the Shardeum ecosystem fund.
+ULT distribution stops; future development supported by the Liberdus project.
